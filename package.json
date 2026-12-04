@@ -9,7 +9,7 @@
     "watch": "node build.mjs --watch"
   },
   "dependencies": {
-    "@hosikuzu/shared": "github:hosikuzu-ragu/minecraft-script-shared#v2.12.0-beta.1.26.66-2"
+    "@hosikuzu/shared": "github:hosikuzu-ragu/minecraft-beta-script-shared#v2.12.0-beta.1.26.66-3"
   },
   "devDependencies": {
     "@minecraft/server": "2.12.0-beta.1.26.66-stable",
